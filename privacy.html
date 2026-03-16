@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | PartyOrderApp</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="light-theme">
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <i data-lucide="utensils" class="logo-icon"></i> PartyOrder
+            </a>
+
+            <div class="nav-pill hidden-mobile">
+                <a href="index.html#features" class="nav-link">Admin View</a>
+                <a href="index.html#menu-upload" class="nav-link">Menu Upload</a>
+                <a href="index.html#showcase" class="nav-link">Guest Experience</a>
+            </div>
+
+            <div class="nav-actions hidden-mobile">
+                <a href="http://localhost:3000/signup" class="btn btn-primary btn-pill btn-nav">Get Started</a>
+            </div>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero text-center" style="padding-top: 8rem; padding-bottom: 4rem; min-height: auto;">
+        <div class="container">
+            <div class="animate-up">
+                <div class="badge mx-auto mb-4">Legal</div>
+                <h1 class="hero-title mx-auto" style="font-size: clamp(2.5rem, 8vw, 4rem);">Privacy Policy</h1>
+                <p class="hero-subtitle mx-auto">Last updated: March 16, 2026</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container" style="max-width: 800px;">
+            <div class="card glass animate-up delay-1" style="padding: 3rem; border-radius: 2rem;">
+                <div style="line-height: 1.8; color: var(--text-secondary);">
+                    <h2 style="color: var(--text-primary); margin-bottom: 1rem; font-family: 'Outfit', sans-serif;">1.
+                        Introduction</h2>
+                    <p style="margin-bottom: 2rem;">Welcome to PartyOrderApp. Your privacy is critically important to
+                        us. This Privacy Policy explains how we collect, use, and protect your personal information when
+                        you use our service.</p>
+
+                    <h2 style="color: var(--text-primary); margin-bottom: 1rem; font-family: 'Outfit', sans-serif;">2.
+                        Information We Collect</h2>
+                    <p style="margin-bottom: 1rem;">We collect information that you provide directly to us when you
+                        create an event or place an order:</p>
+                    <ul style="margin-bottom: 2rem; padding-left: 1.5rem; list-style-type: disc;">
+                        <li><strong>Host Information:</strong> Email address for account creation and event management.
+                        </li>
+                        <li><strong>Order Information:</strong> Names entered by guests for order identification and
+                            potential "Easter Egg" surprises.</li>
+                        <li><strong>Menu Data:</strong> Restaurant names, item details, and prices uploaded by hosts.
+                        </li>
+                    </ul>
+
+                    <h2 style="color: var(--text-primary); margin-bottom: 1rem; font-family: 'Outfit', sans-serif;">3.
+                        How We Use Information</h2>
+                    <p style="margin-bottom: 1rem;">The information we collect is used to:</p>
+                    <ul style="margin-bottom: 2rem; padding-left: 1.5rem; list-style-type: disc;">
+                        <li>Facilitate food ordering between hosts and guests.</li>
+                        <li>Generate PDF reports for catering purposes.</li>
+                        <li>Provide a personalized experience (including birthday messages).</li>
+                        <li>Improve our platform and features.</li>
+                    </ul>
+
+                    <h2 style="color: var(--text-primary); margin-bottom: 1rem; font-family: 'Outfit', sans-serif;">4.
+                        Data Security</h2>
+                    <p style="margin-bottom: 2rem;">We implement a variety of security measures to maintain the safety
+                        of your personal information. However, no method of transmission over the internet is 100%
+                        secure.</p>
+
+                    <h2 style="color: var(--text-primary); margin-bottom: 1rem; font-family: 'Outfit', sans-serif;">5.
+                        Contact Us</h2>
+                    <p>If you have any questions regarding this Privacy Policy, you may contact us at
+                        bhimeshpatil1@gmail.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo text-lg">
+                    <i data-lucide="utensils" class="logo-icon"></i> PartyOrder
+                </a>
+                <p class="footer-text mt-4 text-sm text-gray-400">
+                    Making group food ordering stress-free since 2026.
+                </p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4 class="footer-heading">App</h4>
+                    <a href="http://localhost:3000/login" class="footer-link">Login</a>
+                    <a href="http://localhost:3000/signup" class="footer-link">Sign Up</a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Legal</h4>
+                    <a href="privacy.html" class="footer-link">Privacy Policy</a>
+                    <a href="terms.html" class="footer-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="text-sm text-center text-gray-500">
+                &copy; <span id="year"></span> PartyOrderApp. Built by Bhimesh
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

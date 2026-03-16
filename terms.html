@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service | PartyOrderApp</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="light-theme">
+    
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <i data-lucide="utensils" class="logo-icon"></i> PartyOrder
+            </a>
+            
+            <div class="nav-pill hidden-mobile">
+                <a href="index.html#features" class="nav-link">Admin View</a>
+                <a href="index.html#menu-upload" class="nav-link">Menu Upload</a>
+                <a href="index.html#showcase" class="nav-link">Guest Experience</a>
+            </div>
+
+            <div class="nav-actions hidden-mobile">
+                <a href="http://localhost:3000/signup" class="btn btn-primary btn-pill btn-nav">Get Started</a>
+            </div>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero text-center" style="padding-top: 8rem; padding-bottom: 4rem; min-height: auto;">
+        <div class="container">
+            <div class="animate-up">
+                <div class="badge mx-auto mb-4">Legal</div>
+                <h1 class="hero-title mx-auto" style="font-size: clamp(2.5rem, 8vw, 4rem);">Terms of Service</h1>
+                <p class="hero-subtitle mx-auto">Last updated: March 16, 2026</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container" style="max-width: 800px;">
+            <div class="card glass animate-up delay-1" style="padding: 3rem; border-radius: 2rem;">
+                <div style="line-height: 1.8; color: var(--text-secondary);">
+                    <h2 style="color: var(--text-primary); margin-bottom: 1rem; font-family: 'Outfit', sans-serif;">1. Agreement to Terms</h2>
+                    <p style="margin-bottom: 2rem;">By accessing or using PartyOrderApp, you agree to be bound by these Terms of Service. If you do not agree, you may not use the platform.</p>
+
+                    <h2 style="color: var(--text-primary); margin-bottom: 1rem; font-family: 'Outfit', sans-serif;">2. Use of Service</h2>
+                    <p style="margin-bottom: 1rem;">PartyOrderApp provides a platform for event hosts to coordinate catering orders with guests. You agree to:</p>
+                    <ul style="margin-bottom: 2rem; padding-left: 1.5rem; list-style-type: disc;">
+                        <li>Provide accurate information when creating events.</li>
+                        <li>Not use the service for any illegal or unauthorized purposes.</li>
+                        <li>Respect the privacy of other users.</li>
+                    </ul>
+
+                    <h2 style="color: var(--text-primary); margin-bottom: 1rem; font-family: 'Outfit', sans-serif;">3. User Content</h2>
+                    <p style="margin-bottom: 2rem;">You are responsible for the menus, images, and guest names uploaded to your events. We reserve the right to remove content that violates our policies or is otherwise objectionable.</p>
+
+                    <h2 style="color: var(--text-primary); margin-bottom: 1rem; font-family: 'Outfit', sans-serif;">4. Disclaimer</h2>
+                    <p style="margin-bottom: 2rem;">PartyOrderApp is provided "as is" and "as available". We make no warranties regarding the accuracy or reliability of the catering orders or the availability of the service.</p>
+
+                    <h2 style="color: var(--text-primary); margin-bottom: 1rem; font-family: 'Outfit', sans-serif;">5. Limitation of Liability</h2>
+                    <p style="margin-bottom: 2rem;">In no event shall PartyOrderApp be liable for any damages arising out of your use or inability to use the service.</p>
+
+                    <h2 style="color: var(--text-primary); margin-bottom: 1rem; font-family: 'Outfit', sans-serif;">6. Changes to Terms</h2>
+                    <p>We reserve the right to modify these terms at any time. Your continued use of the platform constitutes acceptance of the updated terms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo text-lg">
+                    <i data-lucide="utensils" class="logo-icon"></i> PartyOrder
+                </a>
+                <p class="footer-text mt-4 text-sm text-gray-400">
+                    Making group food ordering stress-free since 2026.
+                </p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4 class="footer-heading">App</h4>
+                    <a href="http://localhost:3000/login" class="footer-link">Login</a>
+                    <a href="http://localhost:3000/signup" class="footer-link">Sign Up</a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Legal</h4>
+                    <a href="privacy.html" class="footer-link">Privacy Policy</a>
+                    <a href="terms.html" class="footer-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="text-sm text-center text-gray-500">
+                &copy; <span id="year"></span> PartyOrderApp. Built by Bhimesh
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
