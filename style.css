@@ -457,26 +457,25 @@ a {
 }
 
 /* =========================================
-   Hero Section (Light SaaS)
+   Hero Section (Premium Redesign)
    ========================================= */
 .hero {
-    min-height: auto;
-    padding-top: 12rem;
+    min-height: 90vh; /* More breathing room */
+    padding-top: 10rem;
     padding-bottom: 8rem;
     display: flex;
     align-items: center;
     justify-content: center;
     position: relative;
-    background: var(--bg-base);
-    background-image: radial-gradient(#e2e8f0 1px, transparent 1px);
-    background-size: 40px 40px;
-}
-
-.hero-content {
-    position: relative;
-    z-index: 10;
-    width: 100%;
-    max-width: 900px;
+    background: #fff;
+    /* Sophisticated radial mesh gradient for depth */
+    background-image: 
+        radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.05) 0px, transparent 50%),
+        radial-gradient(at 100% 0%, rgba(217, 70, 239, 0.05) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(99, 102, 241, 0.05) 0px, transparent 50%),
+        radial-gradient(at 0% 100%, rgba(217, 70, 239, 0.05) 0px, transparent 50%),
+        radial-gradient(#e2e8f0 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 40px 40px;
 }
 
 .badge-hero {
@@ -1199,65 +1198,142 @@ a {
 textarea.settings-input { resize: none; height: 80px; }
 
 /* =========================================
-   Media Queries
+   Unified Responsive System
    ========================================= */
-@media (max-width: 900px) {
-    .step-content, .step-empty { padding: 0 1.5rem; }
-    
-    .showcase-item, .showcase-item.reverse {
-        flex-direction: column;
+
+/* Tablets and Laptops */
+@media (max-width: 1024px) {
+    .feature-grid {
+        grid-template-columns: 1fr !important;
         gap: 3rem;
-        text-align: center;
     }
     
-    .showcase-content {
-        display: flex;
-        flex-direction: column;
+    .feature-content {
+        text-align: center;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .feature-list {
         align-items: center;
     }
 }
 
-@media (max-width: 768px) {
-    .nav-links { display: none; }
-    .mobile-menu-btn { display: block; }
-    
-    .hero-actions { flex-direction: column; }
-    .btn-lg { width: 100%; }
-    
-    .hero-stats {
+/* Mobile Devices (Main Breakpoint) */
+@media (max-width: 850px) {
+    .navbar {
+        padding: 1rem 0;
+    }
+
+    .hidden-mobile {
+        display: none !important;
+    }
+
+    .mobile-menu-btn {
+        display: block !important;
+    }
+
+    .hero {
+        padding-top: 6rem;
+        padding-bottom: 4rem;
+        min-height: auto;
+    }
+
+    .hero-title {
+        font-size: clamp(1.75rem, 8vw, 2.5rem) !important;
+        line-height: 1.1 !important;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem !important;
+        margin-bottom: 2.5rem !important;
+    }
+
+    .hero-actions {
         flex-direction: column;
-        gap: 1.5rem;
+        width: 100%;
+        max-width: 280px;
+        margin: 0 auto;
+        gap: 0.75rem;
     }
-    
-    .divider {
-        width: 40px;
-        height: 1px;
+
+    .hero-actions .btn {
+        width: 100%;
+        padding: 0.85rem 1.5rem;
     }
-    
-    .timeline-line { left: 8px; transform: none; }
-    
+
+    .section {
+        padding: 4rem 1.5rem !important;
+    }
+
+    /* Stacking Grids */
+    .grid-stack-mobile {
+        grid-template-columns: 1fr !important;
+    }
+
+    .problem-split-container {
+        grid-template-columns: 1fr !important;
+        border-radius: 1.5rem !important;
+    }
+
+    .vs-badge-centered {
+        display: none !important;
+    }
+
+    /* Steps Timeline */
+    .timeline-line {
+        left: 20px;
+        transform: none;
+    }
+
     .step, .step.reverse {
         flex-direction: column;
         align-items: flex-start;
+        padding-left: 50px;
+        margin-bottom: 3rem;
     }
-    
+
     .step-number {
-        left: 8px;
+        left: 20px;
         top: 0;
         transform: translateX(-50%);
-        width: 30px;
-        height: 30px;
-        font-size: 0.875rem;
     }
-    
-    .step-content, .step.reverse .step-content {
+
+    .step-content {
         width: 100%;
-        padding: 0 0 0 3rem;
+        padding: 0;
         text-align: left;
     }
-    
-    .step-empty { display: none; }
-    
-    .footer-content { flex-direction: column; }
-    .footer-links { flex-direction: column; gap: 2rem; }
+
+    .step-empty {
+        display: none;
+    }
+
+    /* Footer Responsive */
+    .footer-content {
+        flex-direction: column;
+        gap: 2.5rem;
+        text-align: center;
+    }
+
+    .footer-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 2rem;
+    }
+
+    .footer-brand {
+        align-items: center;
+    }
+}
+
+/* Extra Small Phones */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 1rem;
+    }
+
+    .hero-title {
+        font-size: 1.75rem !important;
+    }
 }
