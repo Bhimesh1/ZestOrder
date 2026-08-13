@@ -394,6 +394,29 @@ a {
     transform: translateY(-1px);
 }
 
+.nav-github {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 50%;
+    color: var(--text-muted);
+    transition: color var(--transition-fast), background var(--transition-fast), transform var(--transition-fast);
+}
+
+.nav-github i,
+.nav-github svg {
+    width: 20px;
+    height: 20px;
+}
+
+.nav-github:hover {
+    color: var(--text-main);
+    background: rgba(99, 102, 241, 0.08);
+    transform: translateY(-1px);
+}
+
 .btn-pill {
     border-radius: 2rem;
 }
@@ -698,6 +721,31 @@ a {
 
 .footer-link:hover {
     color: var(--primary);
+}
+
+.footer-github {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+    padding: 0.5rem 0.9rem;
+    border: 1px solid var(--border-subtle);
+    border-radius: 2rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    transition: color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.footer-github svg {
+    width: 16px;
+    height: 16px;
+}
+
+.footer-github:hover {
+    color: var(--text-main);
+    border-color: var(--primary);
+    transform: translateY(-1px);
 }
 
 .footer-bottom {
