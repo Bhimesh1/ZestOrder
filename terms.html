@@ -1,126 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terms of Service | PartyOrderApp</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <title>Terms of Service | ZestOrder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
-<body class="light-theme">
-    
-    <!-- Navbar -->
-    <nav class="navbar" id="navbar">
-        <div class="container nav-content">
-            <a href="index.html" class="logo">
-                <i data-lucide="utensils" class="logo-icon"></i> PartyOrder
-            </a>
 
-            <div class="nav-pill hidden-mobile">
-                <a href="index.html#product-preview" class="nav-link">Benefits</a>
-                <a href="index.html#problem-solution" class="nav-link">The Problem</a>
-                <a href="index.html#core-features" class="nav-link">Features</a>
-                <a href="index.html#features" class="nav-link">Admin View</a>
-            </div>
-
-            <div class="nav-actions hidden-mobile">
-                <a href="https://menurelay.onrender.com/signup" class="nav-link dashboard-link"
-                    style="color: #6366f1;">Dashboard</a>
-                <a href="https://menurelay.onrender.com/signup" class="btn btn-primary btn-pill btn-nav">Get Started</a>
-            </div>
-
-            <button class="mobile-menu-btn" id="mobileMenuBtn">
-                <i data-lucide="menu"></i>
-            </button>
-        </div>
-        <!-- Mobile Menu -->
-        <div class="mobile-menu" id="mobileMenu">
-            <a href="index.html#product-preview" class="nav-link mobile">Benefits</a>
-            <a href="index.html#problem-solution" class="nav-link mobile">The Problem</a>
-            <a href="index.html#core-features" class="nav-link mobile">Features</a>
-            <a href="index.html#features" class="nav-link mobile">Admin View</a>
-            <a href="https://menurelay.onrender.com/signup" class="nav-link mobile"
-                style="color: #6366f1; font-weight: 700;">Dashboard</a>
-            <a href="https://menurelay.onrender.com/signup" class="btn btn-primary btn-pill mobile w-full mt-2">Get
-                Started</a>
-        </div>
-    </nav>
-
-    <!-- Page Header -->
-    <section class="hero text-center" style="padding-top: 8rem; padding-bottom: 4rem; min-height: auto;">
-        <div class="container">
-            <div class="animate-up">
-                <div class="badge mx-auto mb-4">Legal</div>
-                <h1 class="hero-title mx-auto" style="font-size: clamp(2.5rem, 8vw, 4rem);">Terms of Service</h1>
-                <p class="hero-subtitle mx-auto">Last updated: March 16, 2026</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Content Section -->
-    <section class="section" style="padding-top: 0;">
-        <div class="container" style="max-width: 800px;">
-            <div class="card glass animate-up delay-1" style="padding: 3rem; border-radius: 2rem;">
-                <div style="line-height: 1.8; color: var(--text-secondary);">
-                    <h2 style="color: var(--text-primary); margin-bottom: 1rem; font-family: 'Outfit', sans-serif;">1. Agreement to Terms</h2>
-                    <p style="margin-bottom: 2rem;">By accessing or using PartyOrderApp, you agree to be bound by these Terms of Service. If you do not agree, you may not use the platform.</p>
-
-                    <h2 style="color: var(--text-primary); margin-bottom: 1rem; font-family: 'Outfit', sans-serif;">2. Use of Service</h2>
-                    <p style="margin-bottom: 1rem;">PartyOrderApp provides a platform for event hosts to coordinate catering orders with guests. You agree to:</p>
-                    <ul style="margin-bottom: 2rem; padding-left: 1.5rem; list-style-type: disc;">
-                        <li>Provide accurate information when creating events.</li>
-                        <li>Not use the service for any illegal or unauthorized purposes.</li>
-                        <li>Respect the privacy of other users.</li>
-                    </ul>
-
-                    <h2 style="color: var(--text-primary); margin-bottom: 1rem; font-family: 'Outfit', sans-serif;">3. User Content</h2>
-                    <p style="margin-bottom: 2rem;">You are responsible for the menus, images, and guest names uploaded to your events. We reserve the right to remove content that violates our policies or is otherwise objectionable.</p>
-
-                    <h2 style="color: var(--text-primary); margin-bottom: 1rem; font-family: 'Outfit', sans-serif;">4. Disclaimer</h2>
-                    <p style="margin-bottom: 2rem;">PartyOrderApp is provided "as is" and "as available". We make no warranties regarding the accuracy or reliability of the catering orders or the availability of the service.</p>
-
-                    <h2 style="color: var(--text-primary); margin-bottom: 1rem; font-family: 'Outfit', sans-serif;">5. Limitation of Liability</h2>
-                    <p style="margin-bottom: 2rem;">In no event shall PartyOrderApp be liable for any damages arising out of your use or inability to use the service.</p>
-
-                    <h2 style="color: var(--text-primary); margin-bottom: 1rem; font-family: 'Outfit', sans-serif;">6. Changes to Terms</h2>
-                    <p>We reserve the right to modify these terms at any time. Your continued use of the platform constitutes acceptance of the updated terms.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container footer-content">
-            <div class="footer-brand">
-                <a href="index.html" class="logo text-lg">
-                    <i data-lucide="utensils" class="logo-icon"></i> PartyOrder
+<body>
+    <div class="page">
+        <div class="nav-wrap">
+            <nav class="nav" aria-label="Main">
+                <a href="index.html" class="logo">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3 5.3 18.7"/></svg>
+                    ZestOrder
                 </a>
-                <p class="footer-text mt-4 text-sm text-gray-400">
-                    Making group food ordering stress-free since 2026.
-                </p>
-            </div>
-            <div class="footer-links">
-                <div class="footer-col">
-                    <h4 class="footer-heading">App</h4>
-                    <a href="https://menurelay.onrender.com/login" class="footer-link">Login</a>
-                    <a href="https://menurelay.onrender.com/signup" class="footer-link">Sign Up</a>
+                <div class="nav-links">
+                    <a href="index.html#how">How it works</a>
+                    <a href="index.html#features">Features</a>
+                    <a href="index.html#guests">For guests</a>
+                    <a href="index.html#faq">FAQ</a>
+                    <a href="https://github.com/Bhimesh1/menurelay" target="_blank" rel="noopener">GitHub</a>
                 </div>
-                <div class="footer-col">
-                    <h4 class="footer-heading">Legal</h4>
-                    <a href="privacy.html" class="footer-link">Privacy Policy</a>
-                    <a href="terms.html" class="footer-link">Terms of Service</a>
+                <div class="nav-actions">
+                    <a href="https://menurelay.onrender.com/login" class="nav-login">Log in</a>
+                    <a href="https://menurelay.onrender.com/signup" class="btn btn-primary btn-sm">Start hosting</a>
+                    <button type="button" class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="1.8" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+                    </button>
                 </div>
+            </nav>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="index.html#how">How it works</a>
+                <a href="index.html#features">Features</a>
+                <a href="index.html#guests">For guests</a>
+                <a href="index.html#faq">FAQ</a>
+                <a href="https://github.com/Bhimesh1/menurelay" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://menurelay.onrender.com/login">Log in</a>
+                <a href="https://menurelay.onrender.com/signup" class="btn btn-primary">Start hosting</a>
             </div>
         </div>
-        <div class="footer-bottom">
-            <p class="text-sm text-center text-gray-500">
-                &copy; <span id="year"></span> PartyOrderApp. Built by Bhimesh
-            </p>
-        </div>
-    </footer>
+
+        <main class="legal">
+            <h1 class="headline">Terms of Service</h1>
+            <p class="updated">Last updated: March 16, 2026</p>
+            <div class="prose">
+                <h2>1. Agreement to Terms</h2>
+                <p>By accessing or using ZestOrder, you agree to be bound by these Terms of Service. If you do not agree, you may not use the platform.</p>
+                <h2>2. Use of Service</h2>
+                <p>ZestOrder provides a platform for event hosts to coordinate catering orders with guests. You agree to:</p>
+                <ul>
+                <li>Provide accurate information when creating events.</li>
+                <li>Not use the service for any illegal or unauthorized purposes.</li>
+                <li>Respect the privacy of other users.</li>
+                </ul>
+                <h2>3. User Content</h2>
+                <p>You are responsible for the menus, images, and guest names uploaded to your events. We reserve the right to remove content that violates our policies or is otherwise objectionable.</p>
+                <h2>4. Disclaimer</h2>
+                <p>ZestOrder is provided "as is" and "as available". We make no warranties regarding the accuracy or reliability of the catering orders or the availability of the service.</p>
+                <h2>5. Limitation of Liability</h2>
+                <p>In no event shall ZestOrder be liable for any damages arising out of your use or inability to use the service.</p>
+                <h2>6. Changes to Terms</h2>
+                <p>We reserve the right to modify these terms at any time. Your continued use of the platform constitutes acceptance of the updated terms.</p>
+            </div>
+        </main>
+
+        <footer class="container footer">
+            <div class="about">
+                <a href="index.html" class="logo">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3 5.3 18.7"/></svg>
+                    ZestOrder
+                </a>
+                <p>Group food ordering for hosts who’d rather be at the party. Built by Bhimesh. © <span id="year">2026</span></p>
+            </div>
+            <div class="footer-cols">
+                <div><span>App</span><a href="https://menurelay.onrender.com/login">Log in</a><a href="https://menurelay.onrender.com/signup">Sign up</a><a href="https://github.com/Bhimesh1/menurelay" target="_blank" rel="noopener">GitHub</a></div>
+                <div><span>Legal</span><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a></div>
+            </div>
+        </footer>
+    </div>
 
     <script src="script.js"></script>
 </body>
+
 </html>
