@@ -11,7 +11,10 @@
     --zest: #e8590c;
     --ok-bg: #eaf4ec;
     --ok-ink: #1e6b34;
-    --container: 1120px;
+    /* Full width like atlasformac.com: content keeps ~10% side margins and grows with the screen */
+    --gutter: clamp(20px, 10vw - 12px, 240px);
+    --nav-gutter: clamp(12px, 4vw, 96px);
+    --container: 1760px;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -31,28 +34,28 @@ a { color: inherit; text-decoration: none; }
 a:hover { color: #555; }
 img, svg { display: block; }
 
-.page { padding: 0 16px 48px; }
+.page { padding: 0 var(--gutter) 48px; }
 .container { max-width: var(--container); margin: 0 auto; }
 
 /* ---------- Type ---------- */
 .headline {
     margin: 0;
-    font-size: clamp(2.25rem, 5vw, 3.5rem);
+    font-size: clamp(2.25rem, 3.6vw, 4.5rem);
     line-height: 1.08;
     font-weight: 500;
     letter-spacing: -0.035em;
-    max-width: 820px;
+    max-width: 15em;
 }
 .section-title {
     margin: 0;
-    font-size: clamp(1.75rem, 3.4vw, 2.25rem);
+    font-size: clamp(1.75rem, 2.5vw, 3rem);
     line-height: 1.15;
     font-weight: 500;
     letter-spacing: -0.03em;
-    max-width: 760px;
+    max-width: 21em;
 }
 .dim { color: var(--quiet); }
-.lead { margin: 28px 0 0; max-width: 520px; font-size: 18px; line-height: 1.55; color: var(--muted); }
+.lead { margin: 28px 0 0; max-width: 32em; font-size: clamp(18px, 1.15vw, 21px); line-height: 1.55; color: var(--muted); }
 .copy { margin: 0; font-size: 16px; line-height: 1.55; color: var(--muted); }
 .copy strong { color: var(--ink); font-weight: 500; }
 .eyebrow { font-size: 13px; font-weight: 500; color: var(--label); text-transform: uppercase; letter-spacing: 0.06em; }
@@ -84,7 +87,8 @@ img, svg { display: block; }
 .btn-row { display: flex; gap: 12px; flex-wrap: wrap; }
 
 /* ---------- Nav ---------- */
-.nav-wrap { position: sticky; top: 16px; z-index: 20; max-width: var(--container); margin: 16px auto 0; }
+/* The nav runs wider than the content, close to the screen edges */
+.nav-wrap { position: sticky; top: 16px; z-index: 20; margin: 16px calc(var(--nav-gutter) - var(--gutter)) 0; }
 .nav {
     display: flex;
     align-items: center;
@@ -147,9 +151,9 @@ img, svg { display: block; }
 .panel-lg { border-radius: 28px; }
 
 /* Product shot */
-.shot { padding: 64px 48px 0; overflow: hidden; }
+.shot { padding: clamp(40px, 5vw, 96px) clamp(16px, 5vw, 120px) 0; overflow: hidden; }
 .window {
-    max-width: 920px;
+    max-width: 1400px;
     margin: 0 auto;
     background: #fff;
     border-radius: 14px 14px 0 0;
@@ -294,8 +298,8 @@ img, svg { display: block; }
 .faq-list a { text-decoration: underline; }
 
 /* CTA + footer */
-.cta-band { margin-top: 140px; padding: 88px 48px; text-align: center; border-radius: 28px; }
-.cta-band .section-title { margin: 0 auto; max-width: 640px; font-size: clamp(1.9rem, 3.8vw, 2.5rem); letter-spacing: -0.035em; }
+.cta-band { margin-top: 140px; padding: clamp(56px, 7vw, 128px) 48px; text-align: center; border-radius: 28px; }
+.cta-band .section-title { margin: 0 auto; max-width: 17em; font-size: clamp(1.9rem, 2.8vw, 3.25rem); letter-spacing: -0.035em; }
 .cta-band .btn-row { justify-content: center; margin-top: 32px; }
 .footer { padding-top: 72px; display: flex; justify-content: space-between; gap: 40px; flex-wrap: wrap; font-size: 14px; }
 .footer .about { max-width: 300px; }
