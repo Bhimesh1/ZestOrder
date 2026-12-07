@@ -5,14 +5,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy | ZestOrder</title>
+    <meta name="description" content="How ZestOrder handles your data.">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#ffffff">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <div class="page">
+
+        <!-- Nav -->
         <div class="nav-wrap">
             <nav class="nav" aria-label="Main">
                 <a href="index.html" class="logo">
@@ -21,6 +28,7 @@
                 </a>
                 <div class="nav-links">
                     <a href="index.html#how">How it works</a>
+                    <a href="index.html#menu-reading">Menu reading</a>
                     <a href="index.html#features">Features</a>
                     <a href="index.html#guests">For guests</a>
                     <a href="index.html#faq">FAQ</a>
@@ -36,6 +44,7 @@
             </nav>
             <div class="mobile-menu" id="mobileMenu">
                 <a href="index.html#how">How it works</a>
+                <a href="index.html#menu-reading">Menu reading</a>
                 <a href="index.html#features">Features</a>
                 <a href="index.html#guests">For guests</a>
                 <a href="index.html#faq">FAQ</a>
@@ -45,46 +54,88 @@
             </div>
         </div>
 
-        <main class="legal">
-            <h1 class="headline">Privacy Policy</h1>
-            <p class="updated">Last updated: March 16, 2026</p>
-            <div class="prose">
-                <h2>1. Introduction</h2>
-                <p>Welcome to ZestOrder. Your privacy is critically important to us. This Privacy Policy explains how we collect, use, and protect your personal information when you use our service.</p>
-                <h2>2. Information We Collect</h2>
-                <p>We collect information that you provide directly to us when you create an event or place an order:</p>
-                <ul>
-                <li><strong>Host Information:</strong> Email address for account creation and event management. </li>
-                <li><strong>Order Information:</strong> Names entered by guests for order identification and potential "Easter Egg" surprises.</li>
-                <li><strong>Menu Data:</strong> Restaurant names, item details, and prices uploaded by hosts. </li>
-                </ul>
-                <h2>3. How We Use Information</h2>
-                <p>The information we collect is used to:</p>
-                <ul>
-                <li>Facilitate food ordering between hosts and guests.</li>
-                <li>Generate PDF reports for catering purposes.</li>
-                <li>Provide a personalized experience (including birthday messages).</li>
-                <li>Improve our platform and features.</li>
-                </ul>
-                <h2>4. Data Security</h2>
-                <p>We implement a variety of security measures to maintain the safety of your personal information. However, no method of transmission over the internet is 100% secure.</p>
-                <h2>5. Contact Us</h2>
-                <p>If you have any questions regarding this Privacy Policy, you may contact us at bhimeshpatil1@gmail.com</p>
-            </div>
+        <main>
+            <section class="container page-hero">
+                <div class="eyebrow">Legal</div>
+                <h1 class="headline">Privacy Policy</h1>
+                <p class="updated">Last updated: December 7, 2026</p>
+            </section>
+
+            <section class="container legal-wrap">
+                <aside class="legal-toc" aria-label="On this page">
+                    <div class="eyebrow">On this page</div>
+                    <a href="#who">Who we are</a>
+                    <a href="#collect">What we collect</a>
+                    <a href="#ai">Menu reading with AI</a>
+                    <a href="#use">How we use it</a>
+                    <a href="#cookies">Cookies</a>
+                    <a href="#keep">How long we keep it</a>
+                    <a href="#rights">Your rights</a>
+                    <a href="#changes">Changes to this policy</a>
+                    <a href="#contact">Contact</a>
+                </aside>
+                <article class="prose">
+                    <h2 id="who">Who we are</h2>
+                    <p>ZestOrder is a service for collecting group food orders, run by Bhimesh. This policy explains what we store when you host an event or order as a guest, and why. Questions go to <a href="mailto:bhimeshpatil1@gmail.com">bhimeshpatil1@gmail.com</a>.</p>
+                    <h2 id="collect">What we collect</h2>
+                    <p>We only collect what the service needs:</p>
+                    <ul>
+                        <li><strong>Hosts:</strong> your email address and a securely hashed password, plus the events, menus and settings you create.</li>
+                        <li><strong>Guests:</strong> the name you type, what you order, and any note or spice level you add. Guests don’t need an account.</li>
+                        <li><strong>Menus:</strong> restaurant names, dishes, prices and any photos the host uploads.</li>
+                    </ul>
+                    <h2 id="ai">Menu reading with AI</h2>
+                    <p>When a host uses <strong>Read with AI</strong>, the PDF or photos they upload are sent to Google’s Gemini API so it can read the text. Google’s terms for the Gemini API apply, and on the free tier Google may use what it receives to improve its products. Only upload the menu.</p>
+                    <p>When the AI is busy, or the host chooses to read without AI, the files are read in the browser on the host’s own device and are not uploaded for reading.</p>
+                    <h2 id="use">How we use it</h2>
+                    <ul>
+                        <li>To run events: show the menu, collect orders and build the kitchen summary and PDF.</li>
+                        <li>To show guests a personal message from the host, if the host wrote one.</li>
+                        <li>To keep the service secure and working, and to fix problems.</li>
+                    </ul>
+                    <p>We don’t sell your data and we don’t show ads.</p>
+                    <h2 id="cookies">Cookies</h2>
+                    <p>The app uses one cookie to keep hosts signed in. This website sets no cookies, but it loads its fonts from Google Fonts, which means your browser connects to Google’s servers.</p>
+                    <h2 id="keep">How long we keep it</h2>
+                    <p>We keep events, menus and orders until the host deletes them. To delete your account and everything in it, email <a href="mailto:bhimeshpatil1@gmail.com">bhimeshpatil1@gmail.com</a>. Backups are kept for a short time and then overwritten.</p>
+                    <h2 id="rights">Your rights</h2>
+                    <p>You can ask for a copy of the data we hold about you, ask us to correct or delete it, or object to how we use it. You can also complain to your local data protection authority.</p>
+                    <h2 id="changes">Changes to this policy</h2>
+                    <p>If we change this policy, we’ll update the date at the top of this page.</p>
+                    <h2 id="contact">Contact</h2>
+                    <p>Email <a href="mailto:bhimeshpatil1@gmail.com">bhimeshpatil1@gmail.com</a> with any question about your data.</p>
+                </article>
+            </section>
         </main>
 
-        <footer class="container footer">
-            <div class="about">
-                <a href="index.html" class="logo">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3 5.3 18.7"/></svg>
-                    ZestOrder
-                </a>
-                <p>Group food ordering for hosts who’d rather be at the party. Built by Bhimesh. © <span id="year">2026</span></p>
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-top">
+                    <div class="footer-brand">
+                        <a href="index.html" class="logo">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3 5.3 18.7"/></svg>
+                            ZestOrder
+                        </a>
+                        <p>Group food orders, sorted. For hosts who’d rather be at the party.</p>
+                        <div class="footer-cta">
+                            <a href="https://app-zestorder.bhimesh.de/signup" class="btn btn-primary btn-sm">Start hosting</a>
+                            <a href="https://app-zestorder.bhimesh.de/login" class="btn btn-quiet btn-sm">Log in</a>
+                        </div>
+                    </div>
+                    <nav class="footer-cols" aria-label="Footer">
+                        <div><h3>Product</h3><a href="index.html#how">How it works</a><a href="index.html#menu-reading">Menu reading</a><a href="index.html#features">Features</a><a href="index.html#guests">For guests</a><a href="changelog.html">Changelog</a></div>
+                        <div><h3>Company</h3><a href="about.html">About</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a><a href="https://github.com/Bhimesh1/menurelay" target="_blank" rel="noopener">GitHub</a></div>
+                        <div><h3>Legal</h3><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a></div>
+                    </nav>
+                </div>
+                <div class="footer-bottom">
+                    <span>© <span id="year">2026</span> ZestOrder. Built by Bhimesh.</span>
+                    <div class="footer-social">
+                        <a href="https://github.com/Bhimesh1/menurelay" target="_blank" rel="noopener" aria-label="ZestOrder on GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
+                    </div>
+                </div>
             </div>
-            <div class="footer-cols">
-                <div><span>App</span><a href="https://app-zestorder.bhimesh.de/login">Log in</a><a href="https://app-zestorder.bhimesh.de/signup">Sign up</a><a href="https://github.com/Bhimesh1/menurelay" target="_blank" rel="noopener">GitHub</a></div>
-                <div><span>Legal</span><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a></div>
-            </div>
+            <div class="footer-wordmark" aria-hidden="true">ZestOrder</div>
         </footer>
     </div>
 

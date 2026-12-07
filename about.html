@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | ZestOrder</title>
+    <meta name="description" content="Why ZestOrder exists and how it’s built.">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="page">
+
+        <!-- Nav -->
+        <div class="nav-wrap">
+            <nav class="nav" aria-label="Main">
+                <a href="index.html" class="logo">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3 5.3 18.7"/></svg>
+                    ZestOrder
+                </a>
+                <div class="nav-links">
+                    <a href="index.html#how">How it works</a>
+                    <a href="index.html#menu-reading">Menu reading</a>
+                    <a href="index.html#features">Features</a>
+                    <a href="index.html#guests">For guests</a>
+                    <a href="index.html#faq">FAQ</a>
+                    <a href="https://github.com/Bhimesh1/menurelay" target="_blank" rel="noopener">GitHub</a>
+                </div>
+                <div class="nav-actions">
+                    <a href="https://app-zestorder.bhimesh.de/login" class="nav-login">Log in</a>
+                    <a href="https://app-zestorder.bhimesh.de/signup" class="btn btn-primary btn-sm">Start hosting</a>
+                    <button type="button" class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="1.8" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+                    </button>
+                </div>
+            </nav>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="index.html#how">How it works</a>
+                <a href="index.html#menu-reading">Menu reading</a>
+                <a href="index.html#features">Features</a>
+                <a href="index.html#guests">For guests</a>
+                <a href="index.html#faq">FAQ</a>
+                <a href="https://github.com/Bhimesh1/menurelay" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://app-zestorder.bhimesh.de/login">Log in</a>
+                <a href="https://app-zestorder.bhimesh.de/signup" class="btn btn-primary">Start hosting</a>
+            </div>
+        </div>
+
+        <main>
+            <section class="container page-hero">
+                <div class="eyebrow">About</div>
+                <h1 class="headline">Party food orders shouldn’t need a spreadsheet. <span class="dim">So we built the thing we wanted.</span></h1>
+            </section>
+
+            <section class="container section story" style="padding-top: 96px">
+                <h2 class="section-title" style="font-size: clamp(1.5rem, 2vw, 2.25rem)">Why ZestOrder</h2>
+                <div>
+                    <p class="copy">Ordering food for a party usually means a long chat thread, a photo of a menu, and one person copying every message into a list for the restaurant. Somebody always gets missed.</p>
+                    <p class="copy">ZestOrder turns that into one link. The host brings in the restaurant’s menu, guests order from their phones, and the kitchen gets a clean summary. It’s built by Bhimesh, and the code is open on GitHub.</p>
+                </div>
+            </section>
+
+            <section class="container section" style="padding-top: 120px">
+                <h2 class="section-title">What we care about. <span class="dim">Three rules every feature has to follow.</span></h2>
+                <div class="values">
+                    <div class="card"><span class="num">01</span><h3>Guests need nothing but a link.</h3><p>No app, no account, no password. If it takes longer than a minute to order, we’ve done it wrong.</p></div>
+                    <div class="card"><span class="num">02</span><h3>The host stays in charge.</h3><p>The AI suggests, the host decides. Every imported dish can be checked and changed before a guest sees it.</p></div>
+                    <div class="card"><span class="num">03</span><h3>Built in the open.</h3><p>The code is public, the menu reading is free, and when the free AI is busy your device does the work instead.</p></div>
+                </div>
+            </section>
+
+            <section class="container section" style="padding-top: 120px">
+                <div class="notice">
+                    <div><h3>Want to help?</h3><p>Ideas, bug reports and pull requests are all welcome.</p></div>
+                    <div class="btn-row"><a href="careers.html" class="btn btn-quiet btn-sm">Careers</a><a href="https://github.com/Bhimesh1/menurelay" target="_blank" rel="noopener" class="btn btn-primary btn-sm">View on GitHub</a></div>
+                </div>
+            </section>
+
+            <section class="container panel cta-band">
+                <h2 class="section-title">Your next party, minus the spreadsheet.</h2>
+                <div class="btn-row">
+                    <a href="https://app-zestorder.bhimesh.de/signup" class="btn btn-primary">Start hosting</a>
+                    <a href="https://app-zestorder.bhimesh.de/login" class="btn btn-white">Log in</a>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-top">
+                    <div class="footer-brand">
+                        <a href="index.html" class="logo">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3 5.3 18.7"/></svg>
+                            ZestOrder
+                        </a>
+                        <p>Group food orders, sorted. For hosts who’d rather be at the party.</p>
+                        <div class="footer-cta">
+                            <a href="https://app-zestorder.bhimesh.de/signup" class="btn btn-primary btn-sm">Start hosting</a>
+                            <a href="https://app-zestorder.bhimesh.de/login" class="btn btn-quiet btn-sm">Log in</a>
+                        </div>
+                    </div>
+                    <nav class="footer-cols" aria-label="Footer">
+                        <div><h3>Product</h3><a href="index.html#how">How it works</a><a href="index.html#menu-reading">Menu reading</a><a href="index.html#features">Features</a><a href="index.html#guests">For guests</a><a href="changelog.html">Changelog</a></div>
+                        <div><h3>Company</h3><a href="about.html">About</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a><a href="https://github.com/Bhimesh1/menurelay" target="_blank" rel="noopener">GitHub</a></div>
+                        <div><h3>Legal</h3><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a></div>
+                    </nav>
+                </div>
+                <div class="footer-bottom">
+                    <span>© <span id="year">2026</span> ZestOrder. Built by Bhimesh.</span>
+                    <div class="footer-social">
+                        <a href="https://github.com/Bhimesh1/menurelay" target="_blank" rel="noopener" aria-label="ZestOrder on GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-wordmark" aria-hidden="true">ZestOrder</div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
