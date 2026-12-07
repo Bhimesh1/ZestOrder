@@ -7,8 +7,6 @@ services:
     buildCommand: ""
     staticPublishPath: .
     pullRequestPreviewsEnabled: false
-    domains:
-      - zestorder.bhimesh.de
     headers:
       - path: /*
         name: X-Frame-Options
