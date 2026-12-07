@@ -64,6 +64,14 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
+    // Arriving from another page at a section (e.g. /#guests): land on it once fonts and images have loaded,
+    // then turn on smooth scrolling for links within the page
+    window.addEventListener('load', () => {
+        const target = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        if (target) target.scrollIntoView({ block: 'start' });
+        requestAnimationFrame(() => document.documentElement.classList.add('smooth'));
+    }, { once: true });
+
     const year = document.getElementById('year');
     if (year) year.textContent = new Date().getFullYear();
 });

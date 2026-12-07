@@ -19,7 +19,9 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+html { scroll-padding-top: 96px; }
+/* Smooth scrolling only once the page has loaded, so arriving at /#section lands right on it */
+html.smooth { scroll-behavior: smooth; }
 
 body {
     margin: 0;
@@ -627,7 +629,7 @@ img, svg { display: block; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
+    html, html.smooth { scroll-behavior: auto; }
     .btn, .faq-list summary .plus { transition: none; }
     .player * { animation: none !important; }
 }
