@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About | ZestOrder</title>
-    <meta name="description" content="Why ZestOrder exists and how it’s built.">
+    <meta name="description" content="Why ZestOrder exists, who builds it, and how it’s made.">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -58,13 +58,22 @@
             <section class="container page-hero">
                 <div class="eyebrow">About</div>
                 <h1 class="headline">Party food orders shouldn’t need a spreadsheet. <span class="dim">So we built the thing we wanted.</span></h1>
+                <p class="lead">ZestOrder turns a messy group chat into one link, one menu and one clean list for the kitchen. Here’s why it exists, who builds it, and how it works under the hood.</p>
             </section>
 
-            <section class="container section story" style="padding-top: 96px">
+            <section class="container stats" aria-label="ZestOrder in numbers">
+                <div><strong>1 link</strong><span>per party, shared in any group chat</span></div>
+                <div><strong>0 downloads</strong><span>guests order in their phone’s browser</span></div>
+                <div><strong>2 ways</strong><span>to read a menu: with AI, or on your own device</span></div>
+                <div><strong>1 click</strong><span>from the last order to the kitchen PDF</span></div>
+            </section>
+
+            <section class="container section story" style="padding-top: 120px">
                 <h2 class="section-title" style="font-size: clamp(1.5rem, 2vw, 2.25rem)">Why ZestOrder</h2>
                 <div>
-                    <p class="copy">Ordering food for a party usually means a long chat thread, a photo of a menu, and one person copying every message into a list for the restaurant. Somebody always gets missed.</p>
-                    <p class="copy">ZestOrder turns that into one link. The host brings in the restaurant’s menu, guests order from their phones, and the kitchen gets a clean summary. It’s built by <a href="#maker" style="color: var(--ink); text-decoration: underline; text-underline-offset: 3px">Bhimesh</a>, and the code is open on GitHub.</p>
+                    <p class="copy">Ordering food for a party usually means a long chat thread, a photo of a menu, and one person copying every message into a list for the restaurant. Orders arrive as texts, voice notes and screenshots. People change their minds. Somebody always gets missed.</p>
+                    <p class="copy">ZestOrder turns that into one link. The host brings in the restaurant’s menu, guests pick their dishes on their phones, and the kitchen gets a clean summary with every dish counted and every note in place.</p>
+                    <p class="copy">It’s built by <a href="#maker" style="color: var(--ink); text-decoration: underline; text-underline-offset: 3px">Bhimesh</a>, and the code is open on GitHub.</p>
                 </div>
             </section>
 
@@ -90,11 +99,33 @@
             </section>
 
             <section class="container section" style="padding-top: 120px">
-                <h2 class="section-title">What we care about. <span class="dim">Three rules every feature has to follow.</span></h2>
+                <h2 class="section-title">What we care about. <span class="dim">Four rules every feature has to follow.</span></h2>
                 <div class="values">
                     <div class="card"><span class="num">01</span><h3>Guests need nothing but a link.</h3><p>No app, no account, no password. If it takes longer than a minute to order, we’ve done it wrong.</p></div>
                     <div class="card"><span class="num">02</span><h3>The host stays in charge.</h3><p>The AI suggests, the host decides. Every imported dish can be checked and changed before a guest sees it.</p></div>
-                    <div class="card"><span class="num">03</span><h3>Built in the open.</h3><p>The code is public, the menu reading is free, and when the free AI is busy your device does the work instead.</p></div>
+                    <div class="card"><span class="num">03</span><h3>Made for real menus.</h3><p>Dish codes, sizes, diet labels and set menus, the way restaurants actually print them, in German or English.</p></div>
+                    <div class="card"><span class="num">04</span><h3>Built in the open.</h3><p>The code is public, the menu reading is free, and when the free AI is busy your device does the work instead.</p></div>
+                </div>
+            </section>
+
+            <section class="container section" style="padding-top: 120px">
+                <h2 class="section-title">How it came together. <span class="dim">From a first version to what it is today.</span></h2>
+                <ol class="timeline">
+                    <li><time datetime="2026-02">February 2026</time><div><h3>The first version</h3><p>One link for guests, a live order list for the host, and a PDF for the kitchen.</p></div></li>
+                    <li><time datetime="2026-02">February 2026</time><div><h3>Menus that scale</h3><p>Main and sub categories for long menus, and a switch to show or hide any dish.</p></div></li>
+                    <li><time datetime="2026-12">December 2026</time><div><h3>ZestOrder, and menu reading</h3><p>A new name and a full redesign. Upload a PDF or photos and the built-in AI reads the menu, with your device as the backup.</p></div></li>
+                    <li><time datetime="2026-12">December 2026</time><div><h3>Set menus and a new kitchen PDF</h3><p>Set menus you can edit and hide, adding a second page of a menu, and a kitchen PDF in the new design.</p></div></li>
+                    <li class="now"><time>Now</time><div><h3>Still building</h3><p>Every change is listed in the <a href="changelog.html">changelog</a>.</p></div></li>
+                </ol>
+            </section>
+
+            <section class="container section" style="padding-top: 120px">
+                <h2 class="section-title">How it’s built. <span class="dim">Simple parts, chosen to last.</span></h2>
+                <div class="stack">
+                    <div><span class="eyebrow">App</span><h3>Next.js and React</h3><p>One app for the host dashboard and the guest pages, written in TypeScript.</p></div>
+                    <div><span class="eyebrow">Data</span><h3>PostgreSQL</h3><p>Menus, events and orders live in a Postgres database with nightly backups.</p></div>
+                    <div><span class="eyebrow">Menu reading</span><h3>Gemini, with a fallback</h3><p>Google’s Gemini reads PDFs and photos. When it’s busy, Tesseract reads the photos in your browser and our parser sorts the text.</p></div>
+                    <div><span class="eyebrow">Hosting</span><h3>Our own server</h3><p>Docker containers behind Caddy, with HTTPS everywhere. No third-party analytics.</p></div>
                 </div>
             </section>
 
