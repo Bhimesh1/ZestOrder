@@ -539,6 +539,26 @@ img, svg { display: block; }
 .release li strong { color: var(--ink); font-weight: 500; }
 @media (max-width: 720px) { .release { grid-template-columns: 1fr; padding: 36px 0; } }
 
+/* About: the maker */
+.maker { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: 56px clamp(48px, 7vw, 128px); align-items: center; }
+.maker-photos { max-width: 480px; }
+.maker-photos img { display: block; width: 100%; height: auto; object-fit: cover; }
+.ph-main img { aspect-ratio: 4 / 5; border-radius: 24px; background: var(--panel); }
+.maker-text .section-title { margin-top: 16px; }
+.maker-text .copy { margin-top: 18px; max-width: 34em; font-size: 17px; }
+.facts { margin: 32px 0 0; border-top: 1px solid var(--line); max-width: 560px; }
+.facts div { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.facts dt { color: var(--label); }
+.facts dd { margin: 0; }
+.maker .btn-row { margin-top: 28px; }
+@media (max-width: 900px) {
+    .maker { grid-template-columns: 1fr; }
+    .maker-photos { max-width: 420px; }
+}
+@media (max-width: 480px) {
+    .facts div { grid-template-columns: 96px minmax(0, 1fr); }
+}
+
 /* Legal pages: contents on the left, text on the right */
 .legal-wrap { display: grid; grid-template-columns: 240px minmax(0, 720px); gap: 48px clamp(48px, 7vw, 128px); margin-top: 72px; padding-top: 48px; border-top: 1px solid var(--line); }
 .legal-toc { position: sticky; top: 112px; align-self: start; display: flex; flex-direction: column; gap: 10px; font-size: 14px; }
